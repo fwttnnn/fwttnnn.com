@@ -7,8 +7,7 @@
      :games ((:name "Need For Speed: Most Wanted"
               :serial "SLUS-21267")
              (:name "Need For Speed: Carbon"
-              :serial "SLES-54321"
-              :serial "PBPX-95503")
+              :serial "SLES-54321")
              (:name "Gran Turismo 3"
               :serial "PBPX-95503")
              (:name "Gran Turismo 4"
