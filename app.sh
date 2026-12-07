@@ -31,6 +31,7 @@ sbcl --noinform \
      --eval '(ql:quickload :app)' \
      --eval '(app:main)'
 
+cp robots.txt build/ -r
 cp media/ build/ -r
 cp src/script/ build/ -r
 cp src/style/ build/ -r
