@@ -18,8 +18,8 @@
        (:link :rel "preconnect" :href "https://fonts.gstatic.com" :crossorigin t)
        (:link :href "https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&display=swap" :rel "stylesheet")
        (:script :src "/script/load.js")
-       (:script :src "https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js" :async t)
-       (:script :src "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" :async t))
+       (:script :src "https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js")
+       (:script :src "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"))
      (:main
        ,@body)
      (:script :type "module"
