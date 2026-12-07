@@ -8,6 +8,8 @@
               :serial "SLUS-21267")
              (:name "Need For Speed: Carbon"
               :serial "SLES-54321")
+             (:name "Need For Speed: ProStreet"
+              :serial "SLUS-21658")
              (:name "Gran Turismo 3"
               :serial "PBPX-95503")
              (:name "Gran Turismo 4"
@@ -17,7 +19,9 @@
              (:name "Burnout Revenge"
               :serial "SLUS-21242")
              (:name "Sonic Riders"
-              :serial "SLES-53560")))
+              :serial "SLES-53560")
+             (:name "Crash Tag Team Racing"
+              :serial "SLUS-21191")))
     (:genre "Horror"
      :games ((:name "Fatal Frame"
               :serial "SLUS-20388")
@@ -30,11 +34,20 @@
               :serial "SCUS-97481")
              (:name "Devil May Cry 3"
               :serial "SLUS-20964")))
+    (:genre "Rhythm"
+     :games ((:name "Guitar Hero II"
+              :serial "SLES-54442")
+             (:name "Guitar Hero III"
+              :serial "SLUS-21672")))
     (:genre "Open World"
      :games ((:name "Grand Theft Auto: San Andreas"
               :serial "SLUS-20946")
              (:name "Shadow of the Colossus"
-              :serial "SCUS-97472")))
+              :serial "SCUS-97472")
+             (:name "Marc Ecko's Getting Up"
+              :serial "SLES-53459")
+             (:name "SpongeBob SquarePants"
+              :serial "SLUS-20904")))
     (:genre "First Person Shooter"
      :games ((:name "Call Of Duty 3"
               :serial "SLUS-21426")

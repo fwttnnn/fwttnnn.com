@@ -14,7 +14,8 @@
     (:h2 "Music")
     (:ul
       (:li (:a :href "/collection/music/artist" (components/animated/text/bubble/rainbow:component "Artist")))
-      (:li (:a :href "/collection/music/single" (components/animated/text/bubble/rainbow:component "Single"))))
+      (:li (:a :href "/collection/music/single" (components/animated/text/bubble/rainbow:component "Single")))
+      (:li (:a :href "/collection/music/ost" (components/animated/text/bubble/rainbow:component "OST"))))
     (:h2 "Fiction")
     (:ul
       (:li "Cinema"

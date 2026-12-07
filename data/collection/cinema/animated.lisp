@@ -14,10 +14,13 @@
     (:genre "Romance"
      :animes ((:name "Your Name."
                :poster "https://image.tmdb.org/t/p/original/vfJFJPepRKapMd5G2ro7klIRysq.jpg"
-               :link "https://www.kiminona.com/")))
+               :link "https://www.kiminona.com/")
+              (:name "The Wind Rises"
+               :poster "https://image.tmdb.org/t/p/original/jcjNEfMVwBrqDpj0hys1XmTwfpM.jpg"
+               :link "https://www.ghibli.jp/works/kazetachinu")))
     (:genre "Adventure"
      :animes ((:name "Tokyo Ghoul"
-               :poster "https://upload.wikimedia.org/wikipedia/en/e/e5/Tokyo_Ghoul_volume_1_cover.jpg"
+               :poster "https://static1.cbrimages.com/wordpress/wp-content/uploads/sharedimages/2024/10/03133574_poster_w780.jpg"
                :link "https://www.viz.com/tokyo-ghoul")
               (:name "Devil May Cry"
                :poster "https://i.pinimg.com/736x/8d/ba/6b/8dba6b1a44fcccde5fbc1005efc30e59.jpg"
@@ -31,9 +34,24 @@
               (:name "Samurai Champloo"
                :poster "https://image.tmdb.org/t/p/original/53iiVvKUG0sUH2yacfGL0qAs7qr.jpg"
                :link "https://www.jvcmusic.co.jp/sf/SamuraiChamploo/")
-              (:name "Blue Exorcist"
-               :poster "https://upload.wikimedia.org/wikipedia/en/6/62/Blue_Exorcist_vol_1.png"
-               :link "http://ao-ex.com/")))
+              (:name "Dungeon Meshi"
+               :poster "http://www.impawards.com/intl/japan/tv/posters/dungeon_meshi_ver2.jpg"
+               :link "https://delicious-in-dungeon.com")
+              (:name "Assassination Classroom"
+               :poster "https://image.tmdb.org/t/p/original/IG9QJfLAUkgkkvPZLLp8ztaePT.jpg"
+               :link "https://ansatsu-anime.com")
+              (:name "The Promised Neverland"
+               :poster "https://image.tmdb.org/t/p/original/2gqhjggR5GCyWqsOytp9Omxz1fa.jpg"
+               :link "https://neverland-anime.com")
+              (:name "Castle in the Sky"
+               :poster "https://m.media-amazon.com/images/M/MV5BZjcyMjg2MzktNjg4YS00MjQzLTg0YWQtMjUyZDk2Y2Y0YzZjXkEyXkFqcGc@._V1_.jpg"
+               :link "https://www.ghibli.jp/works/laputa")
+              (:name "Kiki's Delivery Service"
+               :poster "https://image.tmdb.org/t/p/original/7nO5DUMnGUuXrA4r2h6ESOKQRrx.jpg"
+               :link "https://www.ghibli.jp/works/majo")
+              (:name "Spirited Away"
+               :poster "https://i.pinimg.com/736x/a1/c6/6f/a1c66f5daa3ec7b3ce73769163888688.jpg"
+               :link "https://www.ghibli.jp/works/chihiro")))
     (:genre "Comedy"
      :animes ((:name "Mob Psycho 100"
                :poster "https://i.pinimg.com/736x/24/d0/4c/24d04c83d7949c8d85b36ae5ee6e3bad.jpg"
