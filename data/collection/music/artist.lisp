@@ -13,7 +13,10 @@
     (:genre "Japanese"
      :artists ((:name "Kaneko Ayano"
                 :link (:spotify "https://open.spotify.com/playlist/2dE5hVZyomFYlJj38VvIxd"
-                       :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/ab69100aded7d0be08dce8e24716ddee.jpg"))))
+                       :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/ab69100aded7d0be08dce8e24716ddee.jpg"))
+               (:name "Plastic Tree"
+                :link (:spotify "https://open.spotify.com/playlist/0g10ZzQ4UE0V4YiX5ITHJY"
+                       :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/4e956d209e084a44bac69d39ef26f8b5.jpg"))))
     (:genre "Lo-Fi"
      :artists ((:name "Joji"
                 :link (:spotify "https://open.spotify.com/playlist/65PW4UJ426vnunfEtPhywC"
@@ -40,6 +43,10 @@
                (:name "Lil Pump"
                 :link (:spotify "https://open.spotify.com/playlist/0krCkBBXxaIMXtHNorADIg"
                        :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/f517b081127620818d99184079e7f50f.jpg"))))
+    (:genre "Rock"
+     :artists ((:name "Queen"
+                :link (:spotify "https://open.spotify.com/playlist/1jJwJjmg4ZluR4RkMc2zin"
+                       :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/ea6513ed529d5a2d5c054e8200db4b50.jpg"))))
     (:genre "Alt Rock"
      :artists ((:name "Radiohead"
                 :link (:spotify "https://open.spotify.com/playlist/5u2XuRC0aoLF8hSVuPHLrf"
@@ -56,6 +63,9 @@
                (:name "Alice in Chains"
                 :link (:spotify "https://open.spotify.com/playlist/0PCqXoH5SUgkPsoYrrpJh0"
                        :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/04532f3efe2d48d2bfada2d39cacf9f2.jpg"))
+               (:name "HIM"
+                :link (:spotify "https://open.spotify.com/playlist/6g7usMQ7IbVcO2GJ0yxpwW"
+                       :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/14a8ff9666f7500cf044a8e8a9a5ed5c.jpg"))
                (:name "Muse"
                 :link (:spotify "https://open.spotify.com/playlist/0FdqmTJRJNlVCQ1xWJsYuQ"
                        :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/32ec91c5d9ac38c57aeaabb3af3b7a83.jpg"))
@@ -186,6 +196,9 @@
                (:name "T.R.I.A.D"
                 :link (:spotify "https://open.spotify.com/playlist/0jWNnEGgZmZ0FOPdrnpkN1"
                        :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/2c2ac0bf1ba79c064e7df938d63cbe63.jpg"))
+               (:name "Noah"
+                :link (:spotify "https://open.spotify.com/playlist/1hNwoIqsbxOv37QEC2yCCC"
+                       :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/ee65d8da9393cbd3b9e566b7a3d45e68.jpg"))
                (:name "Ari Lasso"
                 :link (:spotify "https://open.spotify.com/playlist/7tnJXss0SxveTZclxuXH6J"
                        :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/42ee63009d089e62001fb259dd256e9e.jpg"))

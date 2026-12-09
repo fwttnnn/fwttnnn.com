@@ -14,6 +14,14 @@
               :serial "PBPX-95503")
              (:name "Gran Turismo 4"
               :serial "SCUS-97328")
+             (:name "Colin McRae Rally 3"
+              :serial "SLES-51117")
+             (:name "Colin McRae Rally 4"
+              :serial "SLES-51824")
+             (:name "Colin McRae Rally 2005"
+              :serial "SLES-52636")
+             (:name "Midnight Club 3: DUB Edition Remix"
+              :serial "SLUS-21355")
              (:name "Burnout 3"
               :serial "SLUS-21050")
              (:name "Burnout Revenge"

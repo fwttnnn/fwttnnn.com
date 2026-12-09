@@ -30,7 +30,7 @@
              :link (:playlist "https://open.spotify.com/playlist/29LLKWcUf7iBpyNMClNe5Q"
                     :poster "https://i.pinimg.com/736x/cc/5b/dc/cc5bdc0700cf719e52031cb8b9cfd788.jpg"))
             (:name "God of War"
-             :link (:playlist "https://open.spotify.com/playlist/6dRTYn9tN9CgVPsmljxEty"
+             :link (:playlist "https://open.spotify.com/playlist/0ofWszNQrjoPerS76IFOvB"
                     :poster "https://i.pinimg.com/1200x/6e/9f/46/6e9f466e78ffe49f0e7ae65e4ce54651.jpg"))
             (:name "Devil May Cry"
              :link (:playlist "https://open.spotify.com/playlist/2jAhpZIeBjs0LBoniuXMB4"
@@ -45,6 +45,9 @@
      :osts ((:name "Batman"
              :link (:playlist "https://open.spotify.com/playlist/2006DGFRmPdBspf25JHTmE"
                     :poster "https://i.pinimg.com/736x/d2/28/e7/d228e79939c01fce957989fe2ae949a1.jpg"))
+            (:name "Obsession"
+             :link (:playlist "https://open.spotify.com/playlist/0rlunG9yOPQWPa84HbEABW"
+                    :poster "https://i.scdn.co/image/ab67616d0000e1a3531d56638f62ec451862127e"))
             (:name "Jack Sparrow"
              :link (:playlist "https://open.spotify.com/playlist/5wWGs5crGJroF0abB9VAfx"
                     :poster "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72cdd3ce10c42bf1accd506d504"))
