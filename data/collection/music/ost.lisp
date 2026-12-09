@@ -2,9 +2,6 @@
   (:use #:cl)
   (:export #:+data+))
 
-;; 481x481 
-;; 
-
 (defparameter data/collection/music/ost:+data+
   '((:type "Animated"
      :osts ((:name "The Promised Neverland"
@@ -13,6 +10,9 @@
             (:name "Made in Abyss"
              :link (:playlist "https://open.spotify.com/playlist/3dzJhqEG083LnQmGpkgofQ"
                     :poster "https://i.pinimg.com/736x/1d/e9/e7/1de9e71e4f8399562f5b2b81b74ee235.jpg"))
+            (:name "Your Name."
+             :link (:playlist "https://open.spotify.com/playlist/5y1XWWeIhh47l7lyrwuSOX"
+                    :poster "https://i.pinimg.com/1200x/89/c5/c7/89c5c7f7e07d24d8b15382097623baea.jpg"))
             (:name "Tokyo Ghoul"
              :link (:playlist "https://open.spotify.com/playlist/6dRTYn9tN9CgVPsmljxEty"
                     :poster "https://i.pinimg.com/1200x/45/54/72/45547251af4b11f7371ca1cda4076430.jpg"))

@@ -70,4 +70,57 @@
                :link "https://kotaro-anime.com")
               (:name "Great Pretender"
                :poster "https://image.tmdb.org/t/p/original/Ang6RR0n5a49lEsKRqQrmGyDekF.jpg"
-               :link "https://www.greatpretender.jp")))))
+               :link "https://www.greatpretender.jp")
+              (:name "Despicable Me"
+               :poster "https://image.tmdb.org/t/p/w500/9lOloREsAhBu0pEtU0BgeR1rHyo.jpg"
+               :link "https://www.rottentomatoes.com/m/despicable_me")
+              (:name "Despicable Me 2"
+               :poster "https://image.tmdb.org/t/p/original/zhNirNChLkDv9YCEStn857h7BoI.jpg"
+               :link "https://www.rottentomatoes.com/m/despicable_me_2")
+              (:name "Despicable Me 3"
+               :poster "https://image.tmdb.org/t/p/original/5Wp3owML5MQHyrPZgwYkG1zHtbi.jpg"
+               :link "https://www.rottentomatoes.com/m/despicable_me_3")
+              (:name "Minions"
+               :poster "https://image.tmdb.org/t/p/original/25Okgftcovam73PMIdQeAC22ycu.jpg"
+               :link "https://www.rottentomatoes.com/m/minions")
+              (:name "Minions: The Rise of Gru"
+               :poster "https://image.tmdb.org/t/p/original/wJ3fE5fGjTIdQJG3cZNScdfpNsn.jpg"
+               :link "https://www.rottentomatoes.com/m/minions_the_rise_of_gru")))
+    (:genre "Family"
+     :animes ((:name "The Addams Family"
+               :poster "https://image.tmdb.org/t/p/original/5mFlHmtvD1TIDC1MSuEY4ssTZ50.jpg"
+               :link "https://www.rottentomatoes.com/m/the_addams_family_2019")
+              (:name "The Addams Family 2"
+               :poster "https://image.tmdb.org/t/p/original/7R1dzDltYjPwEQlPml2RzwuvKrL.jpg"
+               :link "https://www.rottentomatoes.com/m/the_addams_family_2")
+              (:name "Klaus"
+               :poster "https://image.tmdb.org/t/p/original/nKlHHE4KKaqmXytM5gt1CvvXvDM.jpg"
+               :link "https://www.rottentomatoes.com/m/klaus")))
+    (:genre "Disney"
+     :animes ((:name "Cars"
+               :poster "https://image.tmdb.org/t/p/original/4EPfGayocyoaoX96siE9Ol3xZUD.jpg"
+               :link "https://www.rottentomatoes.com/m/cars")
+              (:name "Cars 2"
+               :poster "https://image.tmdb.org/t/p/original/xElA8xixuuHYIsIHHZ6bpRuENq7.jpg"
+               :link "https://www.rottentomatoes.com/m/cars_2")
+              (:name "Cars 3"
+               :poster "https://image.tmdb.org/t/p/original/zg5RDxvIIAKsucjuU2EZJIHEIvz.jpg"
+               :link "https://www.rottentomatoes.com/m/cars_3")
+              (:name "Up"
+               :poster "https://image.tmdb.org/t/p/original/aDzADO90jGcVZR8Zp7dGpCTzwaN.jpg"
+               :link "https://www.rottentomatoes.com/m/up")
+              (:name "Toy Story"
+               :poster "https://image.tmdb.org/t/p/original/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg"
+               :link "https://www.rottentomatoes.com/m/toy_story")
+              (:name "Toy Story 2"
+               :poster "https://image.tmdb.org/t/p/original/xVhEI1WCgNCCa5I86AqiwuZoog3.jpg"
+               :link "https://www.rottentomatoes.com/m/toy_story_2")
+              (:name "Toy Story 3"
+               :poster "https://image.tmdb.org/t/p/original/jSzisjO4vcE0dxuzfsl979HIwmS.jpg"
+               :link "https://www.rottentomatoes.com/m/toy_story_3")
+              (:name "Wreck-It Ralph"
+               :poster "https://image.tmdb.org/t/p/original/gaJbCRPjzQ7JPsr8b14FHmE2He9.jpg"
+               :link "https://www.rottentomatoes.com/m/wreck_it_ralph")
+              (:name "A Bug's Life"
+               :poster "https://image.tmdb.org/t/p/original/dwG4D0lAiJ92gWVRfsNakw7dSQO.jpg"
+               :link "https://www.rottentomatoes.com/m/a_bugs_life")))))
