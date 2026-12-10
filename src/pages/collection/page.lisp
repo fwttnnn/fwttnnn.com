@@ -9,8 +9,11 @@
     (:h2 "Cars")
     (:ul
       (:li (:a :href "/collection/cars/daily" (components/animated/text/bubble/rainbow:component "Daily")))
-      (:li (:a :href "/collection/cars/rallye" (components/animated/text/bubble/rainbow:component "Rallye")))
-      (:li (:a :href "/collection/cars/gt3" (components/animated/text/bubble/rainbow:component "GT3"))))
+      (:li "Motorsport"
+        (:ul
+          (:li (:a :href "/collection/cars/motorsport/rallye" (components/animated/text/bubble/rainbow:component "Rallye")))
+          (:li (:a :href "/collection/cars/motorsport/gt3" (components/animated/text/bubble/rainbow:component "GT3")))
+          (:li (:a :href "/collection/cars/motorsport/wec" (components/animated/text/bubble/rainbow:component "WEC"))))))
     (:h2 "Music")
     (:ul
       (:li (:a :href "/collection/music/artist" (components/animated/text/bubble/rainbow:component "Artist")))
