@@ -6,12 +6,12 @@
   (layouts/main:html5 "Collection of Yu-Gi-Oh! cards."
     (:h1 "Yu-Gi-Oh! cards")
     (:p "I mostly like the artwork, not merely their power level:")
-    (:ul
-      (loop for group in data/collection/tcg/yugioh/cards:+data+ do
-        (:li (getf group :archetype)
-          (:ul :style "display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 8px 0px; padding: 0px;"
-            (loop for card in (getf group :cards) do
-              (:li
-                (:img :width 126
-                      :src card
-                      :lt "")))))))))
+    (components/list/image:component
+      data/collection/tcg/yugioh/cards:+data+
+      "126px"
+      nil
+      :key--group (lambda (d) (getf d :archetype))
+      :key--items (lambda (d) (getf d :cards))
+      :key--items-name (lambda (i) nil)
+      :key--items-link (lambda (i) nil)
+      :key--items-image (lambda (i) i))))

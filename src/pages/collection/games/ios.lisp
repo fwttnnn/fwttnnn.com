@@ -5,12 +5,12 @@
 (defun pages/collection/games/ios:render ()
   (layouts/main:html5 "Collection of iOS games."
     (:h1 "Best of iOS")
-    (:ul
-      (loop for items in data/collection/games/ios:+data+ do
-        (:li (getf items :category)
-          (:ul :style "display: flex; gap: 6px; list-style: none; margin: 8px 0px; padding: 0px;"
-            (loop for game in (getf items :games) do
-              (:li (:img :height "64"
-                         :width  "64"
-                         :src    (getf game :cover)
-                         :alt    "")))))))))
+    (components/list/image:component
+      data/collection/games/ios:+data+
+      "64px"
+      "64px"
+      :key--group (lambda (d) (getf d :category))
+      :key--items (lambda (d) (getf d :games))
+      :key--items-name (lambda (i) nil)
+      :key--items-link (lambda (i) nil)
+      :key--items-image (lambda (i) (getf i :cover)))))
