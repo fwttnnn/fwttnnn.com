@@ -11,7 +11,7 @@
     (:ul
       (loop for group in data/collection/tcg/pokemon/pokemons:+data+ do
         (:li (getf group :type)
-          (:ul :style "display: grid; grid-template-columns: max-content max-content; gap: 40px; padding: 0;"
+          (:ul :style "display: flex; flex-wrap: wrap; gap: 40px; list-style: none; margin: 8px 0px; padding: 0px;"
             (loop for pokemon in (getf group :pokemons) do
               (:li :style (format nil "list-style: none; text-align: center; width: ~apx;" +image-size+)
                 (:img :width  +image-size+
