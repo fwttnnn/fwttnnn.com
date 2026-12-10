@@ -33,5 +33,5 @@ sbcl --noinform \
 
 cp robots.txt build/ -r
 cp media/ build/ -r
-cp src/script/ build/ -r
-cp src/style/ build/ -r
+cp script/ build/ -r
+cp style/ build/ -r
