@@ -1,5 +1,5 @@
 (asdf:defsystem "app"
-  :depends-on   ("sta6")
+  :depends-on ("sta6")
   ;; NOTE: set this to `t`
   ;;       to force reload the compiler.
   :serial nil

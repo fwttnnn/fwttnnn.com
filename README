@@ -14,7 +14,6 @@ You have to setup Common Lisp with the following:
 Install dependencies below:
 
     - serve <https://www.npmjs.com/package/serve>
-    - entr <https://github.com/eradman/entr> (optional, for --watch)
 
 Quick Start
 -----------
@@ -27,6 +26,6 @@ Then, serve the build/ folder:
 
     ./app.sh --serve
 
-Optionally, a quick reload flag is available:
+Optionally, you can watch files for quick reload:
 
     ./app.sh --watch

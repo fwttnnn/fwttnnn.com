@@ -6,12 +6,20 @@ while [[ $# -gt 0 ]]; do
       serve build/
       exit 0
       ;;
-    --deploy)
-      vercel --prod
+    --watch)
+      sbcl --noinform \
+           --noprint \
+           --non-interactive \
+           --eval '((lambda ()
+                     (require :asdf)
+                     (load "~/quicklisp/setup.lisp")
+                     (push #p"./" asdf:*central-registry*)))' \
+           --eval '(ql:quickload :app)' \
+           --eval '(app:watch)'
       exit 0
       ;;
-    --watch)
-      find data src media -type f | entr -r ./app.sh
+    --deploy)
+      vercel --prod
       exit 0
       ;;
     *)
