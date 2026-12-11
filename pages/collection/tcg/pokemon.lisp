@@ -22,6 +22,20 @@
                 (:br)
                 (:small (substitute #\Space #\- pokemon))))))))
     (:br)
+    (:h1 "Pokémon TCG Pocket")
+    (:p "Grouped by their energy:")
+    (loop for group in data/collection/tcg/pokemon/cards:+data+ do
+      (:h2 :style "font-size: 18px;" (getf group :energy))
+      (components/list/image:component
+        (getf group :cards)
+        "122.3px"
+        "170.6px"
+        :key--group (lambda (d) (getf d :name))
+        :key--items (lambda (d) (getf d :images))
+        :key--items-name (lambda (i) nil)
+        :key--items-link (lambda (i) nil)
+        :key--items-image (lambda (i) i)))
+    (:br)
     (:h1 "Trainers")
     (:p "Purely based on aesthetics:")
     (:ul

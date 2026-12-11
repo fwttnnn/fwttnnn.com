@@ -131,6 +131,9 @@
                (:name "Porch Light"
                 :link (:spotify "https://open.spotify.com/playlist/6O67qaJJXVcTlbKa16CyEd"
                        :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/3a9ee278565405fcfa9a2116b83701f0.jpg"))
+               (:name "Crying City"
+                :link (:spotify "https://open.spotify.com/playlist/2C50vpdWmoYD51WEhx4Eyt"
+                       :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/22261263d2311ebc3c2ff0e98408e3a4.jpg"))
                (:name "Men I Trust"
                 :link (:spotify "https://open.spotify.com/playlist/397fuyqqCcXAF2plxgJLTt"
                        :profile "https://lastfm-img.freetls.fastly.net/i/u/300x300/62e9b7579ef56ab0ba644c14c471b5c0.jpg"))

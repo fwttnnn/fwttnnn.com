@@ -19,6 +19,12 @@
             (:name "Studio Ghibli"
              :link (:playlist "https://open.spotify.com/playlist/5j6XpWlyyHzQ6cVhWc2lud"
                     :poster "https://i.pinimg.com/736x/ac/38/ba/ac38baa056c5d330b42dded4e74cec1d.jpg"))
+            (:name "Up"
+             :link (:playlist "https://open.spotify.com/playlist/0yvB1q8qCRcyAQCqUJJv3i"
+                    :poster "https://i.pinimg.com/1200x/15/f0/9b/15f09bd752259c23668c52a087626b58.jpg"))
+            (:name "Initial D"
+             :link (:playlist "https://open.spotify.com/playlist/4Z8wWLT03DshsobJANReir"
+                    :poster "https://i.pinimg.com/736x/c3/03/d2/c303d23821c67debc0836f75bb791955.jpg"))
             (:name "Death Note"
              :link (:playlist "https://open.spotify.com/playlist/18MkUr6hoKhUsuYKxmNGWP"
                     :poster "https://i.pinimg.com/736x/16/e9/86/16e986604d40bbdd2264dee320992118.jpg"))
@@ -51,9 +57,6 @@
             (:name "Jack Sparrow"
              :link (:playlist "https://open.spotify.com/playlist/5wWGs5crGJroF0abB9VAfx"
                     :poster "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72cdd3ce10c42bf1accd506d504"))
-            (:name "Up"
-             :link (:playlist "https://open.spotify.com/playlist/0yvB1q8qCRcyAQCqUJJv3i"
-                    :poster "https://i.pinimg.com/1200x/15/f0/9b/15f09bd752259c23668c52a087626b58.jpg"))
             (:name "Harry Potter"
              :link (:playlist "https://open.spotify.com/playlist/52c5gdCnmz0LadA7scgblo"
                     :poster "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c83593dbcf63f74207416a179"))))))

@@ -14,7 +14,7 @@
           (:p 
             (components/animated/link:component
               #'components/animated/text/bubble/pastel:component
-              "mailto:fattan@fwttnnn.com"
+              "mailto:fwttnnn@tuta.io"
               "fattan"))
           (:p "software engineer"))
         (:div
