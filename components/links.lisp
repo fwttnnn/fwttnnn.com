@@ -43,7 +43,7 @@
                    (:li
                      (if children
                          (format nil "~a/" name)
-                         (:a :href path
+                         (:a :href (format nil "/~a" path)
                              (format nil "~a/" name)))
                      (when children
                        (:ul
