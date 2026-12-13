@@ -27,9 +27,9 @@
       (insert-path root path))
     root))
 
-(defun components/links:render ()
+(defun components/links:render (parent)
   (sta6:html
-    (let* ((root (truename "posts/"))
+    (let* ((root (truename parent))
            (paths (mapcar (lambda (path) (namestring
                                            (make-pathname
                                             :type nil
@@ -54,7 +54,8 @@
                            (render-node child path))))))))
         (:ul
           (dolist (node
-                   (sort (copy-list (node-children tree))
-                         #'string<
-                         :key #'node-name))
-            (render-node node "/posts")))))))
+                    (sort (copy-list (node-children tree))
+                          #'string<
+                          :key #'node-name))
+            (let ((parent (car (last (pathname-directory (pathname parent))))))
+              (render-node node parent))))))))

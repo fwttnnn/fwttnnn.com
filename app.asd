@@ -1,5 +1,5 @@
 (asdf:defsystem "app"
-  :depends-on ("sta6")
+  :depends-on ("sta6" "3bmd" "3bmd-ext-code-blocks")
   ;; NOTE: set this to `t`
   ;;       to force reload the compiler.
   :serial nil
@@ -14,11 +14,8 @@
                                        (uiop:directory-files dir "*.lisp")))))
                     (append
                       (walk (uiop:merge-pathnames* "data/" base))
-                      ;; (walk (uiop:merge-pathnames* "src/"  base))
-                      (walk (uiop:merge-pathnames* "components/"  base))
-                      (walk (uiop:merge-pathnames* "helpers/"  base))
-                      (walk (uiop:merge-pathnames* "layouts/"  base))
-                      (walk (uiop:merge-pathnames* "pages/"  base))
-                      (walk (uiop:merge-pathnames* "script/"  base))
-                      (walk (uiop:merge-pathnames* "style/"  base))
+                      (walk (uiop:merge-pathnames* "components/" base))
+                      (walk (uiop:merge-pathnames* "helpers/" base))
+                      (walk (uiop:merge-pathnames* "layouts/" base))
+                      (walk (uiop:merge-pathnames* "pages/" base))
                       '((:file "app"))))))
