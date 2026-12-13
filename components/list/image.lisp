@@ -10,7 +10,8 @@
   (sta6:html
     (:ul
       (loop for group in data do
-        (:li (funcall key--group group)
+        (:li :id (helpers/path:slugify (funcall key--group group))
+           (funcall key--group group)
           (:ul :style "display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 8px 0px; padding: 0px;"
             (loop for item in (funcall key--items group) do
               (let ((name (funcall key--items-name item))

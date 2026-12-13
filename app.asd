@@ -14,8 +14,8 @@
                                        (uiop:directory-files dir "*.lisp")))))
                     (append
                       (walk (uiop:merge-pathnames* "data/" base))
-                      (walk (uiop:merge-pathnames* "components/" base))
                       (walk (uiop:merge-pathnames* "helpers/" base))
+                      (walk (uiop:merge-pathnames* "components/" base))
                       (walk (uiop:merge-pathnames* "layouts/" base))
                       (walk (uiop:merge-pathnames* "pages/" base))
                       '((:file "app"))))))
