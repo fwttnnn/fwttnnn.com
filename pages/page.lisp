@@ -10,7 +10,9 @@
       (:div :class "layout--gallery"
         (:div
           (:div
-            (components/media/image:render "/media/images/profile/me.jpeg"))
+            (:div :style "display: contents;" :title "fattan"
+              (components/media/image:render
+                 "/media/images/profile/me.jpeg")))
           (:p 
             (components/animated/link:render
               #'components/animated/text/bubble/pastel:render
@@ -20,7 +22,8 @@
         (:div
           (:div
             (loop for i in '(1 2 3) do
-              (components/media/image:render (format nil "/media/images/location/bandung/~a.jpg" i))))
+              (:div :style "display: contents;" :title "Bandung"
+                (components/media/image:render (format nil "/media/images/location/bandung/~a.jpg" i)))))
          (:p "bandung, "
              (components/animated/link:render
                #'components/animated/text/bubble/red:render
@@ -30,8 +33,10 @@
          (:p "available to relocate"))
         (:div
           (:div
-            (components/media/image:render "/media/images/company/telyu-place.jpg")
-            (components/media/image:render "/media/images/company/makers-place.jpeg"))
+            (:div :style "display: contents;" :title "Telyu"
+              (components/media/image:render "/media/images/company/telyu-place.jpg"))
+            (:div :style "display: contents;" :title "Makers"
+              (components/media/image:render "/media/images/company/makers-place.jpeg")))
           (:p "over my career, I have worked with "
               (components/animated/link:render
                 #'components/animated/text/bubble/special/telyu:render
@@ -46,16 +51,20 @@
                 "/media/images/company/makers.png")))
         (:div
           (:div
-            (:a :href "https://github.com/fwttnnn/sptfw"
-                :aria-label "project: spotify taste histogram"
-                :target "_blank"
-                :rel "noreferrer noopener"
-                (components/media/video:render "/media/videos/project/sptfw.webm"))
-            (:a :href "https://kontinu.netlify.app/horse/vanilla"
-                :aria-label "project: infinite scroll library"
-                :target "_blank"
-                :rel "noreferrer noopener"
-                (components/media/video:render "/media/videos/project/kontinu.webm")))
+            (:div :style "display: contents;" :title "sptfw"
+              (:a :href "https://github.com/fwttnnn/sptfw"
+                  :aria-label "project: spotify taste histogram"
+                  :target "_blank"
+                  :rel "noreferrer noopener"
+                  :style "display: contents;"
+                (components/media/video:render "/media/videos/project/sptfw.webm")))
+            (:div :style "display: contents;" :title "kontinu"
+              (:a :href "https://kontinu.netlify.app/horse/vanilla"
+                  :aria-label "project: infinite scroll library"
+                  :target "_blank"
+                  :rel "noreferrer noopener"
+                  :style "display: contents;"
+                (components/media/video:render "/media/videos/project/kontinu.webm"))))
           (:p "projects (personal)")
           (:p "more on "
             (components/animated/link:render
@@ -71,9 +80,15 @@
               "/media/images/social/codeberg.png")))
         (:div
           (:div
-            (components/media/image:render "https://i.pinimg.com/736x/e8/d9/ab/e8d9ab86312fb6128476176cde3ef836.jpg")
-            (components/media/image:render "https://i.pinimg.com/1200x/ff/5b/50/ff5b506f6b5979340ea2d71ca8d1c504.jpg")
-            (components/media/image:render "https://i.pinimg.com/1200x/c7/f9/c8/c7f9c8c41ecacbb5e364419e01aeed86.jpg"))
+            (:div :style "display: contents;" :title "-games/ps2"
+              (:a :style "display: contents;" :href "/collection/games/ps2"
+                (components/media/image:render "https://i.pinimg.com/736x/e8/d9/ab/e8d9ab86312fb6128476176cde3ef836.jpg")))
+            (:div :style "display: contents;" :title "-fashion/*"
+              (:a :style "display: contents;" :href "/collection/fashion"
+                (components/media/image:render "https://i.pinimg.com/1200x/ff/5b/50/ff5b506f6b5979340ea2d71ca8d1c504.jpg")))
+            (:div :style "display: contents;" :title "-motorsport/rallye"
+              (:a :style "display: contents;" :href "/collection/cars/motorsport/rallye"
+                (components/media/image:render "https://i.pinimg.com/1200x/c7/f9/c8/c7f9c8c41ecacbb5e364419e01aeed86.jpg"))))
           (:p :style "text-align: justify; margin-bottom: 12px;"
               (:small "*some of these images are pulled from pinterest"))
           (:p "other pages:")
