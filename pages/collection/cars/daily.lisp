@@ -8,7 +8,7 @@
     (:p "I <3 underpowered hatchbacks, they don't slurp as much fuel.")
     (loop for d in data/collection/cars/daily:+data+ do
       (:h2 (getf d :manufacturer))
-      (components/list/image:component
+      (components/list/image:render
         (getf d :cars)
         "240px"
         "140px"

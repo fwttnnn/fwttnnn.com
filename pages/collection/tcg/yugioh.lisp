@@ -6,7 +6,7 @@
   (layouts/main:html5 "Collection of Yu-Gi-Oh! cards."
     (:h1 "Yu-Gi-Oh! cards")
     (:p "I mostly like the artwork, not merely their power level:")
-    (components/list/image:component
+    (components/list/image:render
       data/collection/tcg/yugioh/cards:+data+
       "126px"
       nil

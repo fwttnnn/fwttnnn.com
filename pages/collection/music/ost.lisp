@@ -6,7 +6,7 @@
   (layouts/main:html5 "Collection of music (by OST)."
     (:h1 "Original Sound Track")
     (:p "Grouped by their type:")
-    (components/list/image:component
+    (components/list/image:render
       data/collection/music/ost:+data+
       "80px"
       "80px"

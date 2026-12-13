@@ -1,8 +1,8 @@
 (defpackage #:components/media/video
   (:use #:cl)
-  (:export #:component))
+  (:export #:render))
 
-(defun components/media/video:component (src)
+(defun components/media/video:render (src)
   (sta6:html
     (:video :src         src
             :width       101

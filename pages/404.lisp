@@ -13,6 +13,6 @@
     (:br)
     (:p "Click the " (:span :style "color: #ff00c3; font-style: italic;" "magic link") " below to get back:"
       (:ul (:li (:span :onclick "document.referrer.startsWith(location.origin) ? history.back() : location.href='/'"
-                       (components/animated/text/bubble/rainbow:component "Magic")
+                       (components/animated/text/bubble/rainbow:render "Magic")
                        " "
-                       (components/animated/text/bubble/rainbow:component "Link")))))))
+                       (components/animated/text/bubble/rainbow:render "Link")))))))

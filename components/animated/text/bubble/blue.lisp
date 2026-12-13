@@ -1,8 +1,8 @@
 (defpackage #:components/animated/text/bubble/blue
   (:use #:cl)
-  (:export #:component))
+  (:export #:render))
 
-(defun components/animated/text/bubble/blue:component (text)
+(defun components/animated/text/bubble/blue:render (text)
   (sta6:html
     (:span
       (loop for ch across text do

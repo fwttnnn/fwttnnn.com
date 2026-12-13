@@ -1,8 +1,8 @@
 (defpackage #:components/animated/link
   (:use #:cl)
-  (:export #:component))
+  (:export #:render))
 
-(defun components/animated/link:component (animated-text-component href text &optional icon)
+(defun components/animated/link:render (animated-text-component href text &optional icon)
   (sta6:html
     (when icon
       (:a :style "display: inline-flex; align-items: center; vertical-align: middle;"

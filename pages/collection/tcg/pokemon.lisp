@@ -26,7 +26,7 @@
     (:p "Grouped by their energy:")
     (loop for group in data/collection/tcg/pokemon/cards:+data+ do
       (:h2 :style "font-size: 18px;" (getf group :energy))
-      (components/list/image:component
+      (components/list/image:render
         (getf group :cards)
         "122.3px"
         "170.6px"

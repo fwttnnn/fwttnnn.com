@@ -1,8 +1,8 @@
 (defpackage #:components/media/image
   (:use #:cl)
-  (:export #:component))
+  (:export #:render))
 
-(defun components/media/image:component (src)
+(defun components/media/image:render (src)
   (sta6:html
     (:img :src    src
           :alt    ""

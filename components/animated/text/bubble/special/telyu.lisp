@@ -1,8 +1,8 @@
 (defpackage #:components/animated/text/bubble/special/telyu
   (:use #:cl)
-  (:export #:component))
+  (:export #:render))
 
-(defun components/animated/text/bubble/special/telyu:component (text)
+(defun components/animated/text/bubble/special/telyu:render (text)
   (sta6:html
     (:span
       (loop for ch across text do

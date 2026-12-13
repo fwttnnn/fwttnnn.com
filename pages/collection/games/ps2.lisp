@@ -9,7 +9,7 @@
       (:li (:a :href "https://vimm.net/vault/PS2" "Vimm's Lair"))
       (:li (:a :href "https://www.emuparadise.me/Sony_Playstation_2_ISOs/List-All-Titles-By-Downloads-1/41" "Emuparadise")))
     (:h1 "Best of PS2")
-    (components/list/image:component
+    (components/list/image:render
       data/collection/games/ps2:+data+
       (format nil "~a" (/ 512 4))
       (format nil "~a" (/ 736 4))

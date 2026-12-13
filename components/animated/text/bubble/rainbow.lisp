@@ -1,8 +1,8 @@
 (defpackage #:components/animated/text/bubble/rainbow
   (:use #:cl)
-  (:export #:component))
+  (:export #:render))
 
-(defun components/animated/text/bubble/rainbow:component (text)
+(defun components/animated/text/bubble/rainbow:render (text)
   (sta6:html
     (:span
       (loop for ch across text do

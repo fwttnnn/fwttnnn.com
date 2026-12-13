@@ -1,12 +1,12 @@
 (defpackage #:components/list/image
   (:use #:cl)
-  (:export #:component))
+  (:export #:render))
 
-(defun components/list/image:component (data width height &key key--group
-                                                               key--items
-                                                               key--items-name
-                                                               key--items-link
-                                                               key--items-image)
+(defun components/list/image:render (data width height &key key--group
+                                                            key--items
+                                                            key--items-name
+                                                            key--items-link
+                                                            key--items-image)
   (sta6:html
     (:ul
       (loop for group in data do

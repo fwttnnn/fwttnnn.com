@@ -5,7 +5,7 @@
 (defun pages/collection/games/roblox:render ()
   (layouts/main:html5 "Collection of Roblox games."
     (:h1 "Roblox (Engine)")
-    (components/list/image:component
+    (components/list/image:render
       data/collection/games/roblox:+data+
       "100px"
       "100px"

@@ -6,7 +6,7 @@
   (layouts/main:html5 "Collection of music (by artist)."
     (:h1 "Artist")
     (:p "Grouped by their genre:")
-    (components/list/image:component
+    (components/list/image:render
       data/collection/music/artist:+data+
       "80px"
       "80px"

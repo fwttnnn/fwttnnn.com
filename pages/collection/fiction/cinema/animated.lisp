@@ -6,7 +6,7 @@
   (layouts/main:html5 "Collection of (animated movie) in cinema."
     (:h1 "Animated")
     (:p "Grouped by their genre:")
-    (components/list/image:component
+    (components/list/image:render
       data/collection/cinema/animated:+data+
       "110px"
       "163px"
