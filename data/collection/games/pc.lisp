@@ -55,9 +55,9 @@
              (:name "DiRT 4"
               :link "https://en.wikipedia.org/wiki/Dirt_4"
               :cover "https://img5.dlhas.ir/hosein/Game/June%202017/06/DiRT-4-pc-cover-large.jpg")
-             (:name "DiRT Rally 2.0"
-              :link "https://store.steampowered.com/app/690790/DiRT_Rally_20/"
-              :cover "https://cdn.mobygames.com/covers/19281958-dirt-rally-20-xbox-one-front-cover.png")))
+             (:name "DiRT Rally"
+              :link "https://en.wikipedia.org/wiki/Dirt_Rally"
+              :cover "https://steamcdn-a.akamaihd.net/steam/apps/310560/library_600x900.jpg")))
     (:genre "Moto"
      :games ((:name "TT Isle of Man: Ride on the Edge"
               :link "https://store.steampowered.com/app/626610/TT_Isle_of_Man_Ride_on_the_Edge/"

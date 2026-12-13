@@ -2,6 +2,8 @@
   (:use #:cl)
   (:export #:+data+))
 
+; https://www.smogon.com/__assets/sprites/xy/baxcalibur-A4C3LRKS.gif
+
 (defparameter data/collection/tcg/pokemon/pokemons:+data+
   '((:type "Psychic"
      :pokemons ("Reuniclus"
