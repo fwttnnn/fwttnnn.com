@@ -8,14 +8,22 @@
                              (append
                                (mapcan #'walk (uiop:subdirectories dir))
                                (mapcar (lambda (file)
-                                               `(:file ,(namestring (make-pathname
-                                                                      :type nil
-                                                                      :defaults (enough-namestring file base)))))
-                                       (uiop:directory-files dir "*.lisp")))))
+                                         (namestring (make-pathname
+                                                       :type nil
+                                                       :defaults (enough-namestring file base))))
+                                                    
+                                         
+                                       (uiop:directory-files dir "*.lisp"))))
+                           (modulize (dir dependants)
+                             `(:module ,(string-right-trim "/" dir)
+                               :depends-on ,(mapcar (lambda (d) (string-right-trim "/" d))
+                                                    dependants)
+                               :components ,(mapcar (lambda (f) `(:file ,(subseq f (length dir))))
+                                                    (walk (uiop:merge-pathnames* dir base))))))
                     (append
-                      (walk (uiop:merge-pathnames* "data/" base))
-                      (walk (uiop:merge-pathnames* "helpers/" base))
-                      (walk (uiop:merge-pathnames* "components/" base))
-                      (walk (uiop:merge-pathnames* "layouts/" base))
-                      (walk (uiop:merge-pathnames* "pages/" base))
+                      (list (modulize "data/"       '())
+                            (modulize "helpers/"    '())
+                            (modulize "components/" '("helpers/"))
+                            (modulize "layouts/"    '("helpers/" "components/"))
+                            (modulize "pages/"      '("helpers/" "components/" "layouts/" "data/")))
                       '((:file "app"))))))
